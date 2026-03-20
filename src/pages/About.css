@@ -1,0 +1,81 @@
+.about {
+  padding: 40px 0;
+  background: #f7fafc;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 30px;
+}
+
+.card-header h2 {
+  color: #1a365d;
+  font-size: 1.4rem;
+  font-weight: 600;
+  margin-bottom: 25px;
+  padding-bottom: 15px;
+  border-bottom: 2px solid #e2e8f0;
+}
+
+.education-item, .project-item {
+  margin-bottom: 20px;
+  padding: 15px;
+  background: #f7fafc;
+  border-radius: 8px;
+  border-left: 4px solid #3182ce;
+}
+
+.education-item h3, .project-item h3 {
+  color: #3182ce;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.achievement-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+  padding: 15px;
+  background: #f7fafc;
+  border-radius: 8px;
+}
+
+.badge {
+  background: #3182ce;
+  color: white;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.skill-tag {
+  background: #e2e8f0;
+  color: #1a365d;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  margin: 4px;
+  display: inline-block;
+}
+
+.skill-tag:hover {
+  background: #3182ce;
+  color: white;
+}
+
+.platform-item {
+  padding: 20px;
+  background: #f7fafc;
+  border-radius: 8px;
+  border-left: 4px solid #3182ce;
+  margin-bottom: 15px;
+}
+
+.platform-item h4 {
+  color: #3182ce;
+  font-weight: 600;
+  margin-bottom: 8px;
+}

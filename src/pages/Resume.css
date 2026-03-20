@@ -1,0 +1,71 @@
+.resume {
+  padding: 40px 0;
+  background: #f7fafc;
+  display: flex;
+  align-items: center;
+}
+
+.resume-content {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.resume-card {
+  text-align: center;
+  padding: 50px;
+}
+
+.resume-header h2 {
+  color: #1a365d;
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.resume-header p {
+  color: #4a5568;
+  font-size: 1.1rem;
+  line-height: 1.7;
+}
+
+.resume-actions {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin: 40px 0;
+  flex-wrap: wrap;
+}
+
+.resume-actions .btn {
+  min-width: 180px;
+  padding: 14px 28px;
+}
+
+.resume-preview {
+  background: #edf2f7;
+  padding: 30px;
+  border-radius: 12px;
+  border-left: 4px solid #3182ce;
+  text-align: left;
+}
+
+.resume-preview h3 {
+  color: #1a365d;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.resume-highlights li {
+  color: #4a5568;
+  margin-bottom: 10px;
+  padding-left: 25px;
+  position: relative;
+}
+
+.resume-highlights li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  color: #3182ce;
+  font-weight: bold;
+}
