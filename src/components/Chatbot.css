@@ -131,10 +131,10 @@
 
 @media (max-width: 768px) {
   .chatbot-window {
-    width: 300px;
+    width: calc(100vw - 30px);
     height: 400px;
+    right: 0;
   }
-  
   .chatbot-container {
     bottom: 15px;
     right: 15px;

@@ -5,7 +5,7 @@
 
 .about-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
   gap: 30px;
 }
 
@@ -35,7 +35,9 @@
 .achievement-item {
   display: flex;
   justify-content: space-between;
-  align-items: center;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 8px;
   margin-bottom: 15px;
   padding: 15px;
   background: #f7fafc;
@@ -78,4 +80,8 @@
   color: #3182ce;
   font-weight: 600;
   margin-bottom: 8px;
+}
+
+@media (max-width: 480px) {
+  .about-grid { grid-template-columns: 1fr; }
 }

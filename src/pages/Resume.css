@@ -12,7 +12,7 @@
 
 .resume-card {
   text-align: center;
-  padding: 50px;
+  padding: 30px 20px;
 }
 
 .resume-header h2 {
@@ -68,4 +68,10 @@
   left: 0;
   color: #3182ce;
   font-weight: bold;
+}
+
+@media (max-width: 480px) {
+  .resume-card { padding: 20px 12px; }
+  .resume-actions { flex-direction: column; align-items: center; }
+  .resume-actions .btn { width: 100%; min-width: unset; }
 }

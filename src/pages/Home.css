@@ -98,7 +98,13 @@
 }
 
 @media (max-width: 768px) {
-  .hero-grid { grid-template-columns: 1fr; gap: 40px; text-align: center; }
-  .hero-name { font-size: 2.5rem; }
-  .hero-image { width: 280px; height: 280px; }
+  .hero-grid { grid-template-columns: 1fr; gap: 30px; text-align: center; }
+  .hero-name { font-size: 2rem; }
+  .hero-title { font-size: 1.4rem; }
+  .hero-subtitle { font-size: 1rem; }
+  .hero-description { font-size: 1rem; max-width: 100%; }
+  .hero-buttons { justify-content: center; flex-wrap: wrap; gap: 12px; }
+  .hero-social { justify-content: center; flex-wrap: wrap; gap: 15px; }
+  .hero-image { width: 220px; height: 220px; }
+  .hero-section { padding: 40px 0; }
 }
